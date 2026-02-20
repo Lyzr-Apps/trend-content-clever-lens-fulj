@@ -1,0 +1,62 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "69982bc507f346cb61edda07",
+  "description": "Searches the web for current trends, viral topics, competitor content angles, relevant data points, and statistics related to the user's topic and platform",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "key_trends": [
+        {
+          "trend_title": "string",
+          "description": "string",
+          "relevance_score": "string"
+        }
+      ],
+      "competitor_analysis": [
+        {
+          "competitor": "string",
+          "angle": "string",
+          "performance": "string"
+        }
+      ],
+      "data_points": [
+        {
+          "statistic": "string",
+          "source": "string"
+        }
+      ],
+      "recommended_angles": ["string"],
+      "content_gaps": ["string"],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "key_trends": [
+        {
+          "trend_title": "sample string",
+          "description": "sample string",
+          "relevance_score": "sample string"
+        }
+      ],
+      "competitor_analysis": [
+        {
+          "competitor": "sample string",
+          "angle": "sample string",
+          "performance": "sample string"
+        }
+      ],
+      "data_points": [
+        {
+          "statistic": "sample string",
+          "source": "sample string"
+        }
+      ],
+      "recommended_angles": ["sample string"],
+      "content_gaps": ["sample string"],
+      "summary": "sample string"
+    }
+  }
+}

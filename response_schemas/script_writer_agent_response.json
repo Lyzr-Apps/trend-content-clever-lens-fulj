@@ -1,0 +1,36 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_id": "69982bc50d04bc1c907ec33b",
+  "description": "Writes multi-format content (blog posts, social captions, video scripts) using research output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "title": "string",
+      "format": "string",
+      "hook": "string",
+      "body": "string",
+      "seo_keywords_used": ["string"],
+      "hashtags": ["string"],
+      "call_to_action": "string",
+      "character_count": "number",
+      "estimated_read_time": "string",
+      "edit_suggestions": ["string"]
+    }
+  },
+  "example_response": {
+    "result": {
+      "title": "sample string",
+      "format": "sample string",
+      "hook": "sample string",
+      "body": "sample string",
+      "seo_keywords_used": ["sample string"],
+      "hashtags": ["sample string"],
+      "call_to_action": "sample string",
+      "character_count": 0,
+      "estimated_read_time": "sample string",
+      "edit_suggestions": ["sample string"]
+    }
+  }
+}

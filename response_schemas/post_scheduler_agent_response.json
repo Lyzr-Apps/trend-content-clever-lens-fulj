@@ -1,0 +1,38 @@
+{
+  "agent_name": "Post Scheduler Agent",
+  "agent_id": "69982bec6845a1d1b8a2565c",
+  "description": "Takes user-approved content and schedules or publishes it to Twitter; formats the post appropriately for the platform",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "post_status": "string",
+      "tweet_content": "string",
+      "tweet_thread": [
+        "string"
+      ],
+      "hashtags_used": [
+        "string"
+      ],
+      "character_count": "number",
+      "scheduled_time": "string",
+      "confirmation_message": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "post_status": "sample string",
+      "tweet_content": "sample string",
+      "tweet_thread": [
+        "sample string"
+      ],
+      "hashtags_used": [
+        "sample string"
+      ],
+      "character_count": 0,
+      "scheduled_time": "sample string",
+      "confirmation_message": "sample string"
+    }
+  }
+}

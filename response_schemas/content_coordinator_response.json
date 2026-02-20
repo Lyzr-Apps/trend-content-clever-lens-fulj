@@ -1,0 +1,82 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "69982bda904755664fe7c1eb",
+  "description": "Orchestrates trend research and script writing workflow; routes content brief to sub-agents, aggregates research findings with written draft into a cohesive output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "research_summary": {
+        "key_trends": [
+          "string"
+        ],
+        "data_points": [
+          {
+            "statistic": "string",
+            "source": "string"
+          }
+        ],
+        "competitor_insights": [
+          "string"
+        ]
+      },
+      "content_draft": {
+        "title": "string",
+        "format": "string",
+        "hook": "string",
+        "body": "string",
+        "hashtags": [
+          "string"
+        ],
+        "call_to_action": "string",
+        "character_count": "number",
+        "estimated_read_time": "string"
+      },
+      "seo_analysis": {
+        "keywords_used": [
+          "string"
+        ],
+        "optimization_score": "string"
+      },
+      "quality_notes": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "research_summary": {
+        "key_trends": [
+          "sample string"
+        ],
+        "data_points": [
+          {
+            "statistic": "sample string",
+            "source": "sample string"
+          }
+        ],
+        "competitor_insights": [
+          "sample string"
+        ]
+      },
+      "content_draft": {
+        "title": "sample string",
+        "format": "sample string",
+        "hook": "sample string",
+        "body": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "call_to_action": "sample string",
+        "character_count": 0,
+        "estimated_read_time": "sample string"
+      },
+      "seo_analysis": {
+        "keywords_used": [
+          "sample string"
+        ],
+        "optimization_score": "sample string"
+      },
+      "quality_notes": "sample string"
+    }
+  }
+}

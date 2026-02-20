@@ -1,0 +1,56 @@
+{
+  "app_name": "ContentFlow AI Content Team",
+  "agents": {
+    "content_coordinator": {
+      "agent_id": "69982bda904755664fe7c1eb",
+      "name": "Content Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["69982bc507f346cb61edda07", "69982bc50d04bc1c907ec33b"]
+    },
+    "trend_research": {
+      "agent_id": "69982bc507f346cb61edda07",
+      "name": "Trend Research Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "managed_by": "69982bda904755664fe7c1eb"
+    },
+    "script_writer": {
+      "agent_id": "69982bc50d04bc1c907ec33b",
+      "name": "Script Writer Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_by": "69982bda904755664fe7c1eb"
+    },
+    "post_scheduler": {
+      "agent_id": "69982bec6845a1d1b8a2565c",
+      "name": "Post Scheduler Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["TWITTER_CREATION_OF_A_POST", "TWITTER_USER_LOOKUP_ME"]
+    }
+  },
+  "workflow": {
+    "input_node": "Content Brief",
+    "flow": [
+      {"from": "input_node", "to": "content_coordinator"},
+      {"from": "content_coordinator", "to": "trend_research"},
+      {"from": "content_coordinator", "to": "script_writer"},
+      {"from": "content_coordinator", "to": "post_scheduler"},
+      {"from": "trend_research", "to": "output_node"},
+      {"from": "script_writer", "to": "output_node"},
+      {"from": "post_scheduler", "to": "output_node"}
+    ],
+    "output_node": "Content Output"
+  },
+  "response_schemas": {
+    "trend_research": "response_schemas/trend_research_agent_response.json",
+    "script_writer": "response_schemas/script_writer_agent_response.json",
+    "content_coordinator": "response_schemas/content_coordinator_response.json",
+    "post_scheduler": "response_schemas/post_scheduler_agent_response.json"
+  }
+}
